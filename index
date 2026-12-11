@@ -1,0 +1,215 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dharaneesh Vadivel | BFSI Data Analyst</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #0f172a;
+            color: #e2e8f0;
+            line-height: 1.7;
+        }
+
+        nav {
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #334155;
+        }
+
+        nav a {
+            color: #cbd5e1;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        .hero {
+            padding: 110px 10%;
+            min-height: 440px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            color: white;
+        }
+
+        .hero h2 {
+            color: #38bdf8;
+            margin: 10px 0;
+        }
+
+        .hero p {
+            max-width: 650px;
+            color: #cbd5e1;
+            margin: 20px 0;
+        }
+
+        .button {
+            display: inline-block;
+            background: #0284c7;
+            color: white;
+            padding: 11px 22px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+
+        section {
+            padding: 65px 10%;
+        }
+
+        section h2 {
+            color: #38bdf8;
+            margin-bottom: 25px;
+            font-size: 30px;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 18px;
+            border: 1px solid #334155;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .skills span {
+            background: #1e293b;
+            padding: 10px 18px;
+            border-radius: 6px;
+            border: 1px solid #334155;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            border-top: 1px solid #334155;
+            color: #94a3b8;
+        }
+
+        @media (max-width: 600px) {
+            .hero h1 {
+                font-size: 34px;
+            }
+
+            nav {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            nav a {
+                margin: 0 6px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <strong>Dharaneesh.</strong>
+        <div>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <div class="hero">
+        <h1>Hi, I'm Dharaneesh</h1>
+        <h2>BFSI Data Analyst</h2>
+        <p>
+            Data Analyst with 4 years of experience in Banking
+            and Financial Services. Skilled in SQL, Python,
+            Power BI and Advanced Excel. Passionate about
+            transforming complex data into meaningful
+            business insights.
+        </p>
+        <a href="#projects" class="button">Explore My Work</a>
+    </div>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <div class="card">
+            I have 4 years of experience in BFSI data analytics,
+            working with data analysis, reporting, data quality
+            and business intelligence.
+
+            I enjoy solving business problems through data,
+            developing dashboards and identifying meaningful
+            patterns that support business decisions.
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2>Technical Skills</h2>
+        <div class="skills">
+            <span>SQL / MySQL</span>
+            <span>Python</span>
+            <span>Power BI</span>
+            <span>DAX</span>
+            <span>Advanced Excel</span>
+            <span>Pandas</span>
+            <span>Data Analysis</span>
+            <span>Data Visualization</span>
+            <span>Data Validation</span>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Featured Projects</h2>
+
+        <div class="card">
+            <h3>Banking Data Analysis</h3>
+            <p>SQL-based analysis of banking data to identify
+            business trends and customer insights.</p>
+            <p><strong>Tools:</strong> SQL, Excel</p>
+        </div>
+
+        <div class="card">
+            <h3>Power BI Dashboard</h3>
+            <p>Interactive dashboard for analysing business
+            performance and key metrics.</p>
+            <p><strong>Tools:</strong> Power BI, DAX</p>
+        </div>
+
+        <div class="card">
+            <h3>Python Data Analysis</h3>
+            <p>Data cleaning, transformation and exploratory
+            analysis using Python.</p>
+            <p><strong>Tools:</strong> Python, Pandas</p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Let's Connect</h2>
+        <div class="card">
+            <p>Interested in Data Analyst and BI Analyst opportunities.</p>
+            <p>GitHub: github.com/dharaneesh-vadivel</p>
+            <p>LinkedIn: Add your LinkedIn profile URL</p>
+            <p>Email: Add your professional email address</p>
+        </div>
+    </section>
+
+    <footer>
+        © 2026 Dharaneesh Vadivel | BFSI Data Analyst
+    </footer>
+
+</body>
+</html>
