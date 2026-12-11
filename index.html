@@ -1,555 +1,236 @@
-
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Dharaneesh Vadivel | BFSI Data Analyst</title>
-
-    <style>
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: Arial, sans-serif;
-        }
-
-        html {
-            scroll-behavior: smooth;
-        }
-
-        body {
-            background: #0f172a;
-            color: #e2e8f0;
-            line-height: 1.7;
-        }
-
-        /* NAVIGATION */
-
-        nav {
-            padding: 20px 8%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            border-bottom: 1px solid #334155;
-            position: sticky;
-            top: 0;
-            background: #0f172a;
-            z-index: 100;
-        }
-
-        nav strong {
-            font-size: 22px;
-            color: white;
-        }
-
-        nav a {
-            color: #cbd5e1;
-            text-decoration: none;
-            margin-left: 20px;
-            transition: 0.3s;
-        }
-
-        nav a:hover {
-            color: #38bdf8;
-        }
-
-        /* HERO SECTION */
-
-        .hero {
-            padding: 110px 10%;
-            min-height: 440px;
-        }
-
-        .hero h1 {
-            font-size: 48px;
-            color: white;
-        }
-
-        .hero h2 {
-            color: #38bdf8;
-            margin: 10px 0;
-        }
-
-        .hero p {
-            max-width: 650px;
-            color: #cbd5e1;
-            margin: 20px 0;
-        }
-
-        .button {
-            display: inline-block;
-            background: #0284c7;
-            color: white;
-            padding: 11px 22px;
-            border-radius: 6px;
-            text-decoration: none;
-            transition: 0.3s;
-        }
-
-        .button:hover {
-            background: #0369a1;
-        }
-
-        /* COMMON SECTIONS */
-
-        section {
-            padding: 65px 10%;
-        }
-
-        section h2 {
-            color: #38bdf8;
-            margin-bottom: 25px;
-            font-size: 30px;
-        }
-
-        .card {
-            background: #1e293b;
-            padding: 25px;
-            border-radius: 10px;
-            margin-bottom: 18px;
-            border: 1px solid #334155;
-        }
-
-        /* SKILLS */
-
-        .skills {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 12px;
-        }
-
-        .skills span {
-            background: #1e293b;
-            padding: 10px 18px;
-            border-radius: 6px;
-            border: 1px solid #334155;
-        }
-
-        /* CONTACT SECTION */
-
-        #contact {
-            padding-bottom: 80px;
-        }
-
-        #contact .intro {
-            color: #cbd5e1;
-            margin-top: -15px;
-            margin-bottom: 35px;
-        }
-
-        .contact-container {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 25px;
-        }
-
-        .contact-card h3 {
-            color: white;
-            margin-bottom: 20px;
-            font-size: 22px;
-        }
-
-        .contact-item {
-            margin-bottom: 24px;
-        }
-
-        .contact-item h4 {
-            color: #38bdf8;
-            margin-bottom: 5px;
-        }
-
-        .contact-item p,
-        .contact-item a {
-            color: #cbd5e1;
-            text-decoration: none;
-        }
-
-        .contact-item a:hover {
-            color: #38bdf8;
-        }
-
-        /* SOCIAL LINKS */
-
-        .social-links {
-            display: flex;
-            gap: 15px;
-            flex-wrap: wrap;
-            margin-top: 12px;
-        }
-
-        .social-links a {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            width: 45px;
-            height: 45px;
-            border: 1px solid #475569;
-            border-radius: 8px;
-            color: #38bdf8;
-            transition: 0.3s;
-        }
-
-        .social-links a:hover {
-            background: #0284c7;
-            color: white;
-            transform: translateY(-3px);
-        }
-
-        .social-links svg {
-            width: 22px;
-            height: 22px;
-            fill: currentColor;
-        }
-
-        /* CONTACT FORM */
-
-        .contact-form {
-            display: flex;
-            flex-direction: column;
-            gap: 12px;
-        }
-
-        .contact-form label {
-            color: #cbd5e1;
-            font-weight: bold;
-        }
-
-        .contact-form input,
-        .contact-form textarea {
-            width: 100%;
-            padding: 13px;
-            background: #0f172a;
-            border: 1px solid #475569;
-            border-radius: 6px;
-            color: white;
-            outline: none;
-            font-size: 14px;
-        }
-
-        .contact-form input:focus,
-        .contact-form textarea:focus {
-            border-color: #38bdf8;
-        }
-
-        .contact-form textarea {
-            resize: vertical;
-        }
-
-        .contact-form button {
-            padding: 13px;
-            background: #0284c7;
-            color: white;
-            border: none;
-            border-radius: 6px;
-            cursor: pointer;
-            font-size: 15px;
-            transition: 0.3s;
-        }
-
-        .contact-form button:hover {
-            background: #0369a1;
-        }
-
-        /* FOOTER */
-
-        footer {
-            text-align: center;
-            padding: 25px;
-            border-top: 1px solid #334155;
-            color: #94a3b8;
-        }
-
-        /* MOBILE RESPONSIVENESS */
-
-        @media (max-width: 768px) {
-
-            nav {
-                flex-direction: column;
-                gap: 12px;
-            }
-
-            nav a {
-                margin: 0 7px;
-                font-size: 14px;
-            }
-
-            .hero {
-                padding: 80px 8%;
-            }
-
-            .hero h1 {
-                font-size: 36px;
-            }
-
-            section {
-                padding: 50px 8%;
-            }
-
-            .contact-container {
-                grid-template-columns: 1fr;
-            }
-
-        }
-
-    </style>
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#08111f">
+  <meta name="description" content="Dharaneesh — BFSI Data Analyst. SQL, Power BI, Python and data storytelling.">
+  <title>Dharaneesh | BFSI Data Analyst</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#08111f;--panel:#101d30;--panel2:#13243a;--text:#edf4ff;--muted:#9aabc2;--line:rgba(174,198,230,.14);--accent:#57e0d0;--accent2:#83aaff;--shadow:0 24px 70px rgba(0,0,0,.25)}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;scroll-padding-top:90px}
+    body{font-family:"DM Sans",sans-serif;background:var(--bg);color:var(--text);line-height:1.65;overflow-x:hidden}
+    body:before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(ellipse at 12% 8%,rgba(55,141,164,.17),transparent 34%),radial-gradient(ellipse at 88% 30%,rgba(94,116,190,.15),transparent 32%),var(--bg)}
+    a{color:inherit;text-decoration:none}
+    button{font:inherit}
+    .container{width:min(1120px,calc(100% - 44px));margin:auto}
+    .topbar{height:76px;position:fixed;top:0;left:0;right:0;z-index:20;background:rgba(8,17,31,.78);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+    .nav{height:100%;display:flex;align-items:center;justify-content:space-between}
+    .brand{font:800 1.12rem Manrope,sans-serif;letter-spacing:-.05em}.brand span{color:var(--accent)}
+    .navlinks{display:flex;align-items:center;gap:30px}.navlinks a{font-size:.9rem;color:var(--muted);transition:.2s}.navlinks a:hover,.navlinks a.active{color:var(--accent)}
+    .nav-actions{display:flex;align-items:center;gap:12px}
+    .icon-btn,.menu-btn{border:1px solid var(--line);background:var(--panel);color:var(--text);width:40px;height:40px;border-radius:12px;display:grid;place-items:center;cursor:pointer}
+    .menu-btn{display:none}
+    .hero{min-height:720px;display:grid;align-items:center;padding:140px 0 90px;position:relative}
+    .hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:60px;align-items:center}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;border:1px solid rgba(87,224,208,.25);background:rgba(87,224,208,.07);color:var(--accent);padding:8px 13px;border-radius:30px;font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+    .pulse{width:7px;height:7px;background:var(--accent);border-radius:50%;box-shadow:0 0 0 5px rgba(87,224,208,.12)}
+    h1,h2,h3{font-family:Manrope,sans-serif;line-height:1.15;letter-spacing:-.045em}
+    h1{font-size:clamp(3rem,6vw,5.3rem);margin:24px 0 16px}
+    .gradient{background:linear-gradient(100deg,var(--accent),#9bb9ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .roleline{font-size:clamp(1.1rem,2vw,1.45rem);color:#d4e0f1;font-weight:600;min-height:42px}
+    .roleline .cursor{color:var(--accent);animation:blink .8s infinite}
+    @keyframes blink{50%{opacity:0}}
+    .hero-copy{max-width:610px;color:var(--muted);font-size:1.04rem;margin:20px 0 30px}
+    .actions{display:flex;gap:13px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 19px;border-radius:12px;font-weight:700;font-size:.91rem;border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s;cursor:pointer}
+    .btn:hover{transform:translateY(-3px)}
+    .btn-primary{background:var(--accent);color:#06201f;box-shadow:0 10px 30px rgba(87,224,208,.15)}
+    .btn-secondary{border-color:var(--line);background:rgba(255,255,255,.025);color:var(--text)}
+    .hero-card{position:relative;background:linear-gradient(145deg,rgba(24,43,67,.95),rgba(12,25,42,.92));border:1px solid var(--line);border-radius:26px;padding:28px;box-shadow:var(--shadow);overflow:hidden}
+    .hero-card:before{content:"";position:absolute;width:220px;height:220px;right:-90px;top:-110px;border-radius:50%;background:rgba(87,224,208,.12);filter:blur(2px)}
+    .code-top{display:flex;gap:7px;margin-bottom:25px}.code-top i{width:8px;height:8px;border-radius:50%;background:#49617b}
+    .code-label{font-size:.75rem;color:var(--muted);letter-spacing:.12em;text-transform:uppercase;margin-bottom:15px}
+    .code-line{font:500 .9rem ui-monospace,SFMono-Regular,Consolas,monospace;color:#c7d8ef;margin:12px 0;white-space:nowrap}
+    .code-line .key{color:#83aaff}.code-line .value{color:var(--accent)}
+    .mini-stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:27px}
+    .stat{background:rgba(255,255,255,.035);border:1px solid var(--line);padding:15px;border-radius:14px}
+    .stat strong{display:block;font:800 1.5rem Manrope;color:var(--accent)}.stat span{font-size:.76rem;color:var(--muted)}
+    section{padding:100px 0}
+    .section-head{margin-bottom:38px;max-width:680px}
+    .kicker{color:var(--accent);font-size:.78rem;font-weight:800;letter-spacing:.15em;text-transform:uppercase;margin-bottom:12px}
+    h2{font-size:clamp(2rem,4vw,3rem);margin-bottom:13px}
+    .section-head p,.muted{color:var(--muted)}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+    .panel{background:linear-gradient(145deg,rgba(18,34,55,.88),rgba(13,27,45,.9));border:1px solid var(--line);border-radius:20px;padding:28px}
+    .panel p{color:var(--muted);margin-top:12px}
+    .focus-list{display:grid;gap:15px;margin-top:20px}
+    .focus-item{display:flex;gap:13px;align-items:flex-start}
+    .focus-icon{width:35px;height:35px;flex:0 0 35px;display:grid;place-items:center;border-radius:10px;background:rgba(87,224,208,.1);color:var(--accent)}
+    .focus-item strong{display:block;font-size:.94rem}.focus-item span{font-size:.83rem;color:var(--muted)}
+    .skill-toolbar{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:22px}
+    .filter{padding:9px 15px;border:1px solid var(--line);border-radius:30px;color:var(--muted);background:transparent;cursor:pointer;font-size:.83rem}
+    .filter.active,.filter:hover{background:rgba(87,224,208,.12);border-color:rgba(87,224,208,.4);color:var(--accent)}
+    .skills-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
+    .skill{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:19px;transition:.25s}
+    .skill:hover{transform:translateY(-5px);border-color:rgba(87,224,208,.45)}
+    .skill .symbol{font:800 1.1rem Manrope;color:var(--accent);margin-bottom:12px}
+    .skill h3{font-size:1rem;letter-spacing:-.02em}.skill p{font-size:.79rem;color:var(--muted);margin-top:6px}
+    .projects-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    .project{background:var(--panel);border:1px solid var(--line);border-radius:19px;padding:24px;position:relative;overflow:hidden;transition:.25s}
+    .project:hover{transform:translateY(-5px);border-color:rgba(131,170,255,.45)}
+    .project-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}
+    .project-mark{width:42px;height:42px;border-radius:13px;background:rgba(131,170,255,.12);color:var(--accent2);display:grid;place-items:center;font-weight:800}
+    .status{font-size:.7rem;color:var(--accent);border:1px solid rgba(87,224,208,.25);border-radius:30px;padding:5px 9px}
+    .project h3{font-size:1.15rem;letter-spacing:-.025em}.project p{color:var(--muted);font-size:.88rem;margin:10px 0 17px}
+    .tags{display:flex;gap:7px;flex-wrap:wrap}.tags span{font-size:.72rem;color:#b9c9df;background:rgba(255,255,255,.055);padding:5px 9px;border-radius:7px}
+    .project-note{font-size:.78rem;color:var(--muted);margin-top:22px}
+    .contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:22px}
+    .contact-links{display:grid;gap:13px;margin-top:25px}
+    .contact-link{display:flex;gap:13px;align-items:center;padding:13px;border:1px solid var(--line);border-radius:13px;transition:.2s}
+    .contact-link:hover{border-color:rgba(87,224,208,.4);background:rgba(87,224,208,.04)}
+    .contact-link .focus-icon{flex:0 0 38px;width:38px;height:38px}
+    .contact-link small{display:block;color:var(--muted);font-size:.73rem}.contact-link strong{font-size:.88rem;overflow-wrap:anywhere}
+    form{display:grid;gap:14px}.form-row{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+    label{display:block;color:#c8d6e8;font-size:.8rem;margin-bottom:7px}
+    input,textarea{width:100%;background:#0a1728;border:1px solid var(--line);border-radius:10px;padding:12px 13px;color:var(--text);font:inherit;font-size:.88rem;outline:none;transition:border .2s}
+    input:focus,textarea:focus{border-color:var(--accent)}textarea{min-height:130px;resize:vertical}
+    .form-hint{font-size:.74rem;color:var(--muted)}
+    footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:.8rem}
+    .footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:translateY(0)}
+    .to-top{position:fixed;right:22px;bottom:22px;width:43px;height:43px;border:1px solid var(--line);border-radius:13px;background:var(--panel2);color:var(--accent);display:grid;place-items:center;opacity:0;pointer-events:none;transition:.2s;z-index:10;cursor:pointer}.to-top.show{opacity:1;pointer-events:auto}
+    body.light{--bg:#f2f6fb;--panel:#fff;--panel2:#fff;--text:#142238;--muted:#62738a;--line:rgba(33,57,87,.15);--shadow:0 24px 70px rgba(30,55,85,.12)}
+    body.light:before{background:radial-gradient(ellipse at 12% 8%,rgba(55,141,164,.11),transparent 34%),#f2f6fb}
+    body.light .topbar{background:rgba(242,246,251,.82)}body.light .hero-card{background:linear-gradient(145deg,#fff,#edf4fb)}body.light input,body.light textarea{background:#f8fbff;color:var(--text)}body.light .code-line{color:#344b67}
+    @media(max-width:850px){.hero-grid{grid-template-columns:1fr;gap:35px}.hero{min-height:auto}.hero-card{max-width:550px}.skills-grid{grid-template-columns:repeat(2,1fr)}.contact-grid{grid-template-columns:1fr}.about-grid{grid-template-columns:1fr}}
+    @media(max-width:620px){.container{width:min(100% - 32px,1120px)}.topbar{height:68px}.menu-btn{display:grid}.navlinks{display:none;position:absolute;top:68px;left:0;right:0;background:var(--panel);border-bottom:1px solid var(--line);padding:18px 24px;flex-direction:column;align-items:flex-start;gap:18px}.navlinks.open{display:flex}.hero{padding:120px 0 65px}section{padding:72px 0}h1{font-size:3.1rem}.skills-grid,.projects-grid{grid-template-columns:1fr}.form-row{grid-template-columns:1fr}.hero-card{padding:21px}.footer-inner{flex-direction:column}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+  </style>
 </head>
-
 <body>
-
-    <!-- NAVIGATION -->
-
-    <nav>
-
-        <strong>Dharaneesh.</strong>
-
-        <div>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#contact">Contact</a>
-        </div>
-
-    </nav>
-
-
-    <!-- HERO SECTION -->
-
-    <div class="hero">
-
-        <h1>Hi, I'm Dharaneesh</h1>
-
-        <h2>BFSI Data Analyst</h2>
-
-        <p>
-            Data Analyst with 4 years of experience in Banking
-            and Financial Services. Skilled in SQL, Python,
-            Power BI and Advanced Excel. Passionate about
-            transforming complex data into meaningful
-            business insights.
-        </p>
-
-        <a href="#contact" class="button">
-            Get In Touch
-        </a>
-
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="#home">Dharaneesh<span>.</span></a>
+      <nav class="navlinks" id="navlinks" aria-label="Main navigation">
+        <a href="#home" class="active">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Portfolio</a><a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle light and dark theme" title="Toggle theme">☼</button>
+        <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+      </div>
     </div>
+  </header>
 
-
-    <!-- ABOUT SECTION -->
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="reveal">
+          <div class="eyebrow"><span class="pulse"></span> Open to data analyst opportunities</div>
+          <h1>Turning data<br>into <span class="gradient">decisions.</span></h1>
+          <div class="roleline">I'm a <span id="typedRole">BFSI Data Analyst</span> </div>
+          <p class="hero-copy">Hi, I'm Dharaneesh. I bring around 4 years of BFSI-focused experience and enjoy working with data to uncover insights, improve reporting and support better business decisions. Currently strengthening my skills in analytics and business intelligence.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#work">Explore my portfolio <span>↗</span></a>
+            <a class="btn btn-secondary" href="#contact">Let's connect <span>→</span></a>
+          </div>
+        </div>
+        <div class="hero-card reveal">
+          <div class="code-top"><i></i><i></i><i></i></div>
+          <div class="code-label">A little about my work</div>
+          <div class="code-line"><span class="key">const</span> analyst = {</div>
+          <div class="code-line">&nbsp;&nbsp;focus: <span class="value">"BFSI Analytics"</span>,</div>
+          <div class="code-line">&nbsp;&nbsp;tools: [<span class="value">"SQL"</span>, <span class="value">"Power BI"</span>,</div>
+          <div class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="value">"Python"</span>, <span class="value">"Excel"</span>],</div>
+          <div class="code-line">&nbsp;&nbsp;approach: <span class="value">"Curious & data-driven"</span></div>
+          <div class="code-line">};</div>
+          <div class="mini-stats">
+            <div class="stat"><strong>4 yrs</strong><span>BFSI experience</span></div>
+            <div class="stat"><strong>4</strong><span>Core analytics tools</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
 
     <section id="about">
-
-        <h2>About Me</h2>
-
-        <div class="card">
-
-            I have 4 years of experience in BFSI data analytics,
-            working with data analysis, reporting, data quality
-            and business intelligence.
-
-            I enjoy solving business problems through data,
-            developing dashboards and identifying meaningful
-            patterns that support business decisions.
-
+      <div class="container">
+        <div class="section-head reveal"><div class="kicker">About me</div><h2>Business context meets <span class="gradient">data thinking.</span></h2><p>I’m interested in making complex information easier to understand and useful for business teams.</p></div>
+        <div class="about-grid">
+          <article class="panel reveal"><h3>My journey</h3><p>My professional experience includes working at Tata Consultancy Services, with exposure to the banking and financial services domain. I’m now focused on growing further as a Data Analyst, strengthening my technical toolkit and building practical portfolio case studies.</p><p>I value clear problem statements, reliable data and dashboards that help people take action.</p></article>
+          <article class="panel reveal"><h3>What I focus on</h3><div class="focus-list">
+            <div class="focus-item"><div class="focus-icon">⌕</div><div><strong>Data analysis</strong><span>Explore, clean and validate data to find meaningful patterns.</span></div></div>
+            <div class="focus-item"><div class="focus-icon">▥</div><div><strong>Business intelligence</strong><span>Build clear reports and dashboards for decision support.</span></div></div>
+            <div class="focus-item"><div class="focus-icon">◎</div><div><strong>BFSI domain</strong><span>Apply banking and financial services context to analytics questions.</span></div></div>
+          </div></article>
         </div>
-
+      </div>
     </section>
-
-
-    <!-- SKILLS SECTION -->
 
     <section id="skills">
-
-        <h2>Technical Skills</h2>
-
-        <div class="skills">
-
-            <span>SQL / MySQL</span>
-            <span>Python</span>
-            <span>Power BI</span>
-            <span>DAX</span>
-            <span>Advanced Excel</span>
-            <span>Pandas</span>
-            <span>Data Analysis</span>
-            <span>Data Visualization</span>
-            <span>Data Validation</span>
-
+      <div class="container">
+        <div class="section-head reveal"><div class="kicker">My toolkit</div><h2>Skills I'm <span class="gradient">working with.</span></h2><p>Choose a category to explore the tools and areas I use in my analytics learning and practice.</p></div>
+        <div class="skill-toolbar reveal" role="group" aria-label="Filter skills">
+          <button class="filter active" data-filter="all">All skills</button><button class="filter" data-filter="query">Data & SQL</button><button class="filter" data-filter="visual">Visualisation</button><button class="filter" data-filter="code">Programming</button><button class="filter" data-filter="business">Business</button>
         </div>
-
+        <div class="skills-grid">
+          <article class="skill reveal" data-category="query"><div class="symbol">SQL</div><h3>MySQL</h3><p>Joins, CTEs, subqueries, aggregations and window functions.</p></article>
+          <article class="skill reveal" data-category="visual"><div class="symbol">▥</div><h3>Power BI</h3><p>Data modelling, DAX, interactive reports and dashboards.</p></article>
+          <article class="skill reveal" data-category="code"><div class="symbol">Py</div><h3>Python</h3><p>Pandas, NumPy and data cleaning and analysis workflows.</p></article>
+          <article class="skill reveal" data-category="visual"><div class="symbol">X</div><h3>Advanced Excel</h3><p>Lookups, PivotTables, formulas and reporting.</p></article>
+          <article class="skill reveal" data-category="business"><div class="symbol">◎</div><h3>Business analysis</h3><p>Understanding requirements, metrics and business questions.</p></article>
+          <article class="skill reveal" data-category="business"><div class="symbol">✓</div><h3>Data quality</h3><p>Validation, reconciliation and identifying data issues.</p></article>
+          <article class="skill reveal" data-category="query"><div class="symbol">DB</div><h3>Data management</h3><p>Structured data, relational concepts and querying.</p></article>
+          <article class="skill reveal" data-category="business"><div class="symbol">↗</div><h3>Insight communication</h3><p>Presenting findings in a clear, business-friendly way.</p></article>
+        </div>
+      </div>
     </section>
 
-
-    <!-- CONTACT SECTION -->
+    <section id="work">
+      <div class="container">
+        <div class="section-head reveal"><div class="kicker">Portfolio</div><h2>Projects & <span class="gradient">case studies.</span></h2><p>This section will grow as I complete and publish practical analytics projects. The cards below are planned portfolio case studies, not claimed client deliverables.</p></div>
+        <div class="projects-grid">
+          <article class="project reveal"><div class="project-top"><div class="project-mark">01</div><span class="status">In progress</span></div><h3>Banking KYC data analysis</h3><p>A portfolio case study exploring customer data quality, KYC reporting metrics and operational insights using a sample dataset.</p><div class="tags"><span>SQL</span><span>Excel</span><span>Power BI</span><span>BFSI</span></div></article>
+          <article class="project reveal"><div class="project-top"><div class="project-mark">02</div><span class="status">Planned</span></div><h3>Retail banking dashboard</h3><p>An interactive dashboard concept to analyse customer segments, account activity and key banking performance indicators.</p><div class="tags"><span>Power BI</span><span>DAX</span><span>Data modelling</span></div></article>
+        </div>
+        <p class="project-note">Project status is shown transparently. I'll add repository and live-demo links here once each case study is completed and published.</p>
+      </div>
+    </section>
 
     <section id="contact">
-
-        <h2>Get In Touch</h2>
-
-        <p class="intro">
-            Let's discuss how I can contribute to your next project.
-        </p>
-
-        <div class="contact-container">
-
-            <!-- CONNECT WITH ME -->
-
-            <div class="card contact-card">
-
-                <h3>Connect With Me</h3>
-
-                <div class="contact-item">
-
-                    <h4>Email</h4>
-
-                    <p>
-                        <a href="mailto:dharaneeshv2000@gmail.com">
-                            dharaneeshv2000@gmail.com
-                        </a>
-                    </p>
-
-                </div>
-
-
-                <div class="contact-item">
-
-                    <h4>Location</h4>
-
-                    <p>India</p>
-
-                </div>
-
-
-                <div class="contact-item">
-
-                    <h4>Social Profiles</h4>
-
-                    <div class="social-links">
-
-                        <!-- LINKEDIN -->
-
-                        <a href="https://www.linkedin.com/in/dharaneesh-vadivel/"
-                           target="_blank"
-                           rel="noopener noreferrer"
-                           aria-label="LinkedIn">
-
-                            <svg viewBox="0 0 24 24">
-                                <path d="M20.45 2H3.55C2.69 2 2 2.68 2 3.52v16.96c0 .84.69 1.52 1.55 1.52h16.9c.86 0 1.55-.68 1.55-1.52V3.52c0-.84-.69-1.52-1.55-1.52zM8 18H5V9h3v9zM6.5 7.73a1.74 1.74 0 1 1 0-3.48 1.74 1.74 0 0 1 0 3.48zM19 18h-3v-4.37c0-1.04-.02-2.38-1.45-2.38-1.45 0-1.67 1.13-1.67 2.3V18h-3V9h2.88v1.23h.04c.4-.76 1.38-1.56 2.83-1.56 3.02 0 3.37 1.99 3.37 4.58V18z"/>
-                            </svg>
-
-                        </a>
-
-
-                        <!-- GITHUB -->
-
-                        <a href="https://github.com/dharaneesh-vadivel/"
-                           target="_blank"
-                           rel="noopener noreferrer"
-                           aria-label="GitHub">
-
-                            <svg viewBox="0 0 24 24">
-                                <path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.73 1.16 1.73 1.16 1 .1.72 2.02 3.41 1.54.1-.73.39-1.23.71-1.52-2.5-.29-5.12-1.25-5.12-5.56 0-1.23.44-2.23 1.16-3.02-.12-.29-.5-1.43.11-2.98 0 0 .95-.3 3.08 1.15a10.7 10.7 0 0 1 5.6 0c2.13-1.45 3.07-1.15 3.07-1.15.61 1.55.23 2.69.11 2.98.72.79 1.16 1.79 1.16 3.02 0 4.32-2.63 5.27-5.14 5.55.4.35.75 1.03.75 2.08v3.1c0 .3.2.65.78.54A11.2 11.2 0 0 0 12 .8z"/>
-                            </svg>
-
-                        </a>
-
-
-                        <!-- EMAIL -->
-
-                        <a href="mailto:dharaneeshv2000@gmail.com"
-                           aria-label="Email">
-
-                            <svg viewBox="0 0 24 24">
-                                <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/>
-                            </svg>
-
-                        </a>
-
-                    </div>
-
-                </div>
-
+      <div class="container">
+        <div class="section-head reveal"><div class="kicker">Get in touch</div><h2>Let's make data <span class="gradient">work better.</span></h2><p>Have an opportunity, a project idea or want to connect? Feel free to reach out.</p></div>
+        <div class="contact-grid">
+          <div class="panel reveal"><h3>Connect with me</h3><p>I'm open to conversations about Data Analyst and Business Intelligence opportunities.</p>
+            <div class="contact-links">
+              <a class="contact-link" href="mailto:dharaneeshv2000@gmail.com"><div class="focus-icon">✉</div><div><small>Email</small><strong>dharaneeshv2000@gmail.com</strong></div></a>
+              <a class="contact-link" href="https://www.linkedin.com/in/dharaneesh-vadivel/" target="_blank" rel="noopener noreferrer"><div class="focus-icon">in</div><div><small>LinkedIn</small><strong>Connect professionally</strong></div></a>
+              <a class="contact-link" href="https://github.com/dharaneesh-vadivel/" target="_blank" rel="noopener noreferrer"><div class="focus-icon">⌘</div><div><small>GitHub</small><strong>Explore my code</strong></div></a>
+              <div class="contact-link"><div class="focus-icon">⌖</div><div><small>Location</small><strong>India</strong></div></div>
             </div>
-
-
-            <!-- CONTACT FORM -->
-
-            <div class="card contact-card">
-
-                <h3>Send Me a Message</h3>
-
-                <form class="contact-form"
-                      action="mailto:dharaneeshv2000@gmail.com"
-                      method="post"
-                      enctype="text/plain">
-
-                    <label for="name">Your Name *</label>
-
-                    <input
-                        type="text"
-                        id="name"
-                        name="Name"
-                        placeholder="Enter your name"
-                        required
-                    >
-
-
-                    <label for="email">Your Email *</label>
-
-                    <input
-                        type="email"
-                        id="email"
-                        name="Email"
-                        placeholder="Enter your email"
-                        required
-                    >
-
-
-                    <label for="subject">Subject</label>
-
-                    <input
-                        type="text"
-                        id="subject"
-                        name="Subject"
-                        placeholder="Enter subject"
-                    >
-
-
-                    <label for="message">Message *</label>
-
-                    <textarea
-                        id="message"
-                        name="Message"
-                        rows="5"
-                        placeholder="Write your message"
-                        required
-                    ></textarea>
-
-
-                    <button type="submit">
-                        Send Message
-                    </button>
-
-                </form>
-
-            </div>
-
+          </div>
+          <div class="panel reveal"><h3>Send a message</h3><p class="muted" style="font-size:.84rem;margin:8px 0 20px">Fill in the details and your email app will open with a prepared message.</p>
+            <form id="contactForm">
+              <div class="form-row"><div><label for="name">Your name *</label><input id="name" name="name" required placeholder="Your name"></div><div><label for="email">Your email *</label><input id="email" name="email" type="email" required placeholder="you@example.com"></div></div>
+              <div><label for="subject">Subject</label><input id="subject" name="subject" placeholder="What would you like to discuss?"></div>
+              <div><label for="message">Message *</label><textarea id="message" name="message" required placeholder="Write your message here..."></textarea></div>
+              <button class="btn btn-primary" type="submit">Prepare email <span>↗</span></button>
+              <p class="form-hint">This form opens your default email application; it does not send or store messages on this website.</p>
+            </form>
+          </div>
         </div>
-
+      </div>
     </section>
-
-
-    <!-- FOOTER -->
-
-    <footer>
-
-        © 2026 Dharaneesh Vadivel | BFSI Data Analyst
-
-    </footer>
-
+  </main>
+  <footer><div class="container footer-inner"><span>© <span id="year"></span> Dharaneesh. Built with curiosity and code.</span><span>Designed for clarity · Powered by data</span></div></footer>
+  <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+  <script>
+    const menuBtn=document.getElementById('menuBtn'),navlinks=document.getElementById('navlinks');
+    menuBtn.addEventListener('click',()=>{const open=navlinks.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));menuBtn.textContent=open?'✕':'☰'});
+    navlinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{navlinks.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');menuBtn.textContent='☰'}));
+    document.getElementById('themeToggle').addEventListener('click',()=>{document.body.classList.toggle('light');localStorage.setItem('portfolio-theme',document.body.classList.contains('light')?'light':'dark')});
+    if(localStorage.getItem('portfolio-theme')==='light')document.body.classList.add('light');
+    document.getElementById('year').textContent=new Date().getFullYear();
+    const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});
+    document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+    document.querySelectorAll('.filter').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));btn.classList.add('active');const f=btn.dataset.filter;document.querySelectorAll('.skill').forEach(card=>{const show=f==='all'||card.dataset.category===f;card.style.display=show?'block':'none'})}));
+    const sections=[...document.querySelectorAll('main section[id]')],links=[...document.querySelectorAll('.navlinks a')],toTop=document.getElementById('toTop');
+    window.addEventListener('scroll',()=>{let current='home';sections.forEach(s=>{if(window.scrollY>=s.offsetTop-150)current=s.id});links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+current));toTop.classList.toggle('show',window.scrollY>450)});
+    toTop.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+    document.getElementById('contactForm').addEventListener('submit',e=>{e.preventDefault();const d=new FormData(e.currentTarget);const subject=encodeURIComponent(d.get('subject')||'Portfolio enquiry');const body=encodeURIComponent(`Name: ${d.get('name')}\nEmail: ${d.get('email')}\n\n${d.get('message')}`);window.location.href=`mailto:dharaneeshv2000@gmail.com?subject=${subject}&body=${body}`});
+  </script>
 </body>
-
 </html>
