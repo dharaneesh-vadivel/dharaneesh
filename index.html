@@ -1,17 +1,24 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Dharaneesh Vadivel | BFSI Data Analyst</title>
 
     <style>
+
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
             font-family: Arial, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
         }
 
         body {
@@ -20,19 +27,37 @@
             line-height: 1.7;
         }
 
+        /* NAVIGATION */
+
         nav {
             padding: 20px 8%;
             display: flex;
             justify-content: space-between;
             align-items: center;
             border-bottom: 1px solid #334155;
+            position: sticky;
+            top: 0;
+            background: #0f172a;
+            z-index: 100;
+        }
+
+        nav strong {
+            font-size: 22px;
+            color: white;
         }
 
         nav a {
             color: #cbd5e1;
             text-decoration: none;
             margin-left: 20px;
+            transition: 0.3s;
         }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        /* HERO SECTION */
 
         .hero {
             padding: 110px 10%;
@@ -62,7 +87,14 @@
             padding: 11px 22px;
             border-radius: 6px;
             text-decoration: none;
+            transition: 0.3s;
         }
+
+        .button:hover {
+            background: #0369a1;
+        }
+
+        /* COMMON SECTIONS */
 
         section {
             padding: 65px 10%;
@@ -82,6 +114,8 @@
             border: 1px solid #334155;
         }
 
+        /* SKILLS */
+
         .skills {
             display: flex;
             flex-wrap: wrap;
@@ -95,6 +129,133 @@
             border: 1px solid #334155;
         }
 
+        /* CONTACT SECTION */
+
+        #contact {
+            padding-bottom: 80px;
+        }
+
+        #contact .intro {
+            color: #cbd5e1;
+            margin-top: -15px;
+            margin-bottom: 35px;
+        }
+
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+        }
+
+        .contact-card h3 {
+            color: white;
+            margin-bottom: 20px;
+            font-size: 22px;
+        }
+
+        .contact-item {
+            margin-bottom: 24px;
+        }
+
+        .contact-item h4 {
+            color: #38bdf8;
+            margin-bottom: 5px;
+        }
+
+        .contact-item p,
+        .contact-item a {
+            color: #cbd5e1;
+            text-decoration: none;
+        }
+
+        .contact-item a:hover {
+            color: #38bdf8;
+        }
+
+        /* SOCIAL LINKS */
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-top: 12px;
+        }
+
+        .social-links a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 45px;
+            height: 45px;
+            border: 1px solid #475569;
+            border-radius: 8px;
+            color: #38bdf8;
+            transition: 0.3s;
+        }
+
+        .social-links a:hover {
+            background: #0284c7;
+            color: white;
+            transform: translateY(-3px);
+        }
+
+        .social-links svg {
+            width: 22px;
+            height: 22px;
+            fill: currentColor;
+        }
+
+        /* CONTACT FORM */
+
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .contact-form label {
+            color: #cbd5e1;
+            font-weight: bold;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 13px;
+            background: #0f172a;
+            border: 1px solid #475569;
+            border-radius: 6px;
+            color: white;
+            outline: none;
+            font-size: 14px;
+        }
+
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+            border-color: #38bdf8;
+        }
+
+        .contact-form textarea {
+            resize: vertical;
+        }
+
+        .contact-form button {
+            padding: 13px;
+            background: #0284c7;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 15px;
+            transition: 0.3s;
+        }
+
+        .contact-form button:hover {
+            background: #0369a1;
+        }
+
+        /* FOOTER */
+
         footer {
             text-align: center;
             padding: 25px;
@@ -102,10 +263,9 @@
             color: #94a3b8;
         }
 
-        @media (max-width: 600px) {
-            .hero h1 {
-                font-size: 34px;
-            }
+        /* MOBILE RESPONSIVENESS */
+
+        @media (max-width: 768px) {
 
             nav {
                 flex-direction: column;
@@ -113,27 +273,57 @@
             }
 
             nav a {
-                margin: 0 6px;
+                margin: 0 7px;
+                font-size: 14px;
             }
+
+            .hero {
+                padding: 80px 8%;
+            }
+
+            .hero h1 {
+                font-size: 36px;
+            }
+
+            section {
+                padding: 50px 8%;
+            }
+
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+
         }
+
     </style>
+
 </head>
 
 <body>
 
+    <!-- NAVIGATION -->
+
     <nav>
+
         <strong>Dharaneesh.</strong>
+
         <div>
             <a href="#about">About</a>
             <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
             <a href="#contact">Contact</a>
         </div>
+
     </nav>
 
+
+    <!-- HERO SECTION -->
+
     <div class="hero">
+
         <h1>Hi, I'm Dharaneesh</h1>
+
         <h2>BFSI Data Analyst</h2>
+
         <p>
             Data Analyst with 4 years of experience in Banking
             and Financial Services. Skilled in SQL, Python,
@@ -141,12 +331,22 @@
             transforming complex data into meaningful
             business insights.
         </p>
-        <a href="#projects" class="button">Explore My Work</a>
+
+        <a href="#contact" class="button">
+            Get In Touch
+        </a>
+
     </div>
 
+
+    <!-- ABOUT SECTION -->
+
     <section id="about">
+
         <h2>About Me</h2>
+
         <div class="card">
+
             I have 4 years of experience in BFSI data analytics,
             working with data analysis, reporting, data quality
             and business intelligence.
@@ -154,12 +354,20 @@
             I enjoy solving business problems through data,
             developing dashboards and identifying meaningful
             patterns that support business decisions.
+
         </div>
+
     </section>
 
+
+    <!-- SKILLS SECTION -->
+
     <section id="skills">
+
         <h2>Technical Skills</h2>
+
         <div class="skills">
+
             <span>SQL / MySQL</span>
             <span>Python</span>
             <span>Power BI</span>
@@ -169,47 +377,179 @@
             <span>Data Analysis</span>
             <span>Data Visualization</span>
             <span>Data Validation</span>
+
         </div>
+
     </section>
 
-    <section id="projects">
-        <h2>Featured Projects</h2>
 
-        <div class="card">
-            <h3>Banking Data Analysis</h3>
-            <p>SQL-based analysis of banking data to identify
-            business trends and customer insights.</p>
-            <p><strong>Tools:</strong> SQL, Excel</p>
-        </div>
-
-        <div class="card">
-            <h3>Power BI Dashboard</h3>
-            <p>Interactive dashboard for analysing business
-            performance and key metrics.</p>
-            <p><strong>Tools:</strong> Power BI, DAX</p>
-        </div>
-
-        <div class="card">
-            <h3>Python Data Analysis</h3>
-            <p>Data cleaning, transformation and exploratory
-            analysis using Python.</p>
-            <p><strong>Tools:</strong> Python, Pandas</p>
-        </div>
-    </section>
+    <!-- CONTACT SECTION -->
 
     <section id="contact">
-        <h2>Let's Connect</h2>
-        <div class="card">
-            <p>Interested in Data Analyst and BI Analyst opportunities.</p>
-            <p>GitHub: github.com/dharaneesh-vadivel</p>
-            <p>LinkedIn: Add your LinkedIn profile URL</p>
-            <p>Email: Add your professional email address</p>
+
+        <h2>Get In Touch</h2>
+
+        <p class="intro">
+            Let's discuss how I can contribute to your next project.
+        </p>
+
+        <div class="contact-container">
+
+            <!-- CONNECT WITH ME -->
+
+            <div class="card contact-card">
+
+                <h3>Connect With Me</h3>
+
+                <div class="contact-item">
+
+                    <h4>Email</h4>
+
+                    <p>
+                        <a href="mailto:dharaneeshv2000@gmail.com">
+                            dharaneeshv2000@gmail.com
+                        </a>
+                    </p>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <h4>Location</h4>
+
+                    <p>India</p>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <h4>Social Profiles</h4>
+
+                    <div class="social-links">
+
+                        <!-- LINKEDIN -->
+
+                        <a href="https://www.linkedin.com/in/dharaneesh-vadivel/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           aria-label="LinkedIn">
+
+                            <svg viewBox="0 0 24 24">
+                                <path d="M20.45 2H3.55C2.69 2 2 2.68 2 3.52v16.96c0 .84.69 1.52 1.55 1.52h16.9c.86 0 1.55-.68 1.55-1.52V3.52c0-.84-.69-1.52-1.55-1.52zM8 18H5V9h3v9zM6.5 7.73a1.74 1.74 0 1 1 0-3.48 1.74 1.74 0 0 1 0 3.48zM19 18h-3v-4.37c0-1.04-.02-2.38-1.45-2.38-1.45 0-1.67 1.13-1.67 2.3V18h-3V9h2.88v1.23h.04c.4-.76 1.38-1.56 2.83-1.56 3.02 0 3.37 1.99 3.37 4.58V18z"/>
+                            </svg>
+
+                        </a>
+
+
+                        <!-- GITHUB -->
+
+                        <a href="https://github.com/dharaneesh-vadivel/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           aria-label="GitHub">
+
+                            <svg viewBox="0 0 24 24">
+                                <path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.73 1.16 1.73 1.16 1 .1.72 2.02 3.41 1.54.1-.73.39-1.23.71-1.52-2.5-.29-5.12-1.25-5.12-5.56 0-1.23.44-2.23 1.16-3.02-.12-.29-.5-1.43.11-2.98 0 0 .95-.3 3.08 1.15a10.7 10.7 0 0 1 5.6 0c2.13-1.45 3.07-1.15 3.07-1.15.61 1.55.23 2.69.11 2.98.72.79 1.16 1.79 1.16 3.02 0 4.32-2.63 5.27-5.14 5.55.4.35.75 1.03.75 2.08v3.1c0 .3.2.65.78.54A11.2 11.2 0 0 0 12 .8z"/>
+                            </svg>
+
+                        </a>
+
+
+                        <!-- EMAIL -->
+
+                        <a href="mailto:dharaneeshv2000@gmail.com"
+                           aria-label="Email">
+
+                            <svg viewBox="0 0 24 24">
+                                <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/>
+                            </svg>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CONTACT FORM -->
+
+            <div class="card contact-card">
+
+                <h3>Send Me a Message</h3>
+
+                <form class="contact-form"
+                      action="mailto:dharaneeshv2000@gmail.com"
+                      method="post"
+                      enctype="text/plain">
+
+                    <label for="name">Your Name *</label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        name="Name"
+                        placeholder="Enter your name"
+                        required
+                    >
+
+
+                    <label for="email">Your Email *</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="Email"
+                        placeholder="Enter your email"
+                        required
+                    >
+
+
+                    <label for="subject">Subject</label>
+
+                    <input
+                        type="text"
+                        id="subject"
+                        name="Subject"
+                        placeholder="Enter subject"
+                    >
+
+
+                    <label for="message">Message *</label>
+
+                    <textarea
+                        id="message"
+                        name="Message"
+                        rows="5"
+                        placeholder="Write your message"
+                        required
+                    ></textarea>
+
+
+                    <button type="submit">
+                        Send Message
+                    </button>
+
+                </form>
+
+            </div>
+
         </div>
+
     </section>
 
+
+    <!-- FOOTER -->
+
     <footer>
+
         © 2026 Dharaneesh Vadivel | BFSI Data Analyst
+
     </footer>
 
 </body>
+
 </html>
